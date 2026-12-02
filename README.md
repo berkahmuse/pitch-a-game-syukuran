@@ -1,5 +1,6 @@
 # FULL MOON — Pitch a Game in One Line
 
+[![make.fun](https://make.fun/badge/u-shino-pitch-a-game-in-one-line-a0014c57.svg)](https://make.fun/c/u-shino-pitch-a-game-in-one-line-a0014c57)
 [![rank](https://make.fun/badge/u-shino-pitch-a-game-in-one-line-a0014c57/berkahmuse/pitch-a-game-syukuran/rank.svg)](https://make.fun/c/u-shino-pitch-a-game-in-one-line-a0014c57)
 [![reward](https://make.fun/badge/u-shino-pitch-a-game-in-one-line-a0014c57/berkahmuse/pitch-a-game-syukuran/reward.svg)](https://make.fun/c/u-shino-pitch-a-game-in-one-line-a0014c57)
 
